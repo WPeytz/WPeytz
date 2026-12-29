@@ -6,6 +6,14 @@ I build intelligent software that makes computers more capable, intuitive, and u
 
 I'm currently exploring proactive AI agents and computer use: how assistants can anticipate useful next steps, interact with applications, and keep people in control.
 
+## Flagship project — [Anticipate](https://github.com/WPeytz/Anticipate)
+
+A native macOS research prototype exploring context-aware, proactive AI assistants that suggest useful next steps and execute approved actions through macOS accessibility APIs.
+
+Built in Swift and SwiftUI, Anticipate combines contextual memory, suggestion ranking, explicit approval, and a computer-use action log. The repository includes reproducible evaluation fixtures, a technical guide, and 64 XCTest methods.
+
+[Explore the source, architecture, and evaluation →](https://github.com/WPeytz/Anticipate)
+
 ## Selected work
 
 | Project | Focus |
@@ -22,7 +30,5 @@ I'm currently exploring proactive AI agents and computer use: how assistants can
 - Proactive agents and context-aware interfaces
 - Reliable, user-approved computer actions and agent evaluation
 - Native macOS prototypes and on-device intelligence
-
-My current prototype, **Anticipate**, explores how a macOS assistant can suggest useful actions and execute approved tasks through accessibility-based computer use.
 
 [Portfolio and writing](https://www.williampeytz.com/) · [LinkedIn](https://www.linkedin.com/in/william-peytz/)
